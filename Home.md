@@ -6,6 +6,17 @@ lng-cv constitutes a set of linguistic tools which allow **(a)** displaying pron
 
 Multiple modern and ancient languages are (projected to be) supported.
 
+### SUPPORTED LANGUAGES
+
+**1. English:** orthography
+
+**2. Latin:** pronunciation & orthography
+
+**3. Quechua:** orthography
+
+**4. Tikuna:** pronunciation & orthography
+
+Support for more languages (including **Polish**, **Spanish**) is under active development.
 
 ### INSTALLATION
 
