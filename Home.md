@@ -1,4 +1,4 @@
-### WHAT IS LNG-CV
+# WHAT IS LNG-CV
 
 lng-cv may stand for _"language converter"_, _"linguistic converter"_, _"lenguaje convertido"_, and the like.
 
@@ -6,7 +6,7 @@ lng-cv constitutes a set of linguistic tools which allow **(a)** displaying pron
 
 Multiple modern and ancient languages are (projected to be) supported.
 
-### SUPPORTED LANGUAGES
+# SUPPORTED LANGUAGES
 
 **1. English:** orthography
 
@@ -18,7 +18,7 @@ Multiple modern and ancient languages are (projected to be) supported.
 
 Support for more languages (including **Polish**, **Spanish**) is under active development.
 
-### INSTALLATION
+# INSTALLATION
 
 **1a.** Download the binary "lng-cv" for Linux x86_64.
 
@@ -38,11 +38,11 @@ sudo cp lng-cv /usr/bin/
 
 sudo cp lng-cv /var/usrlocal/bin/
 
-### USAGE
+# USAGE
 
 ![help](https://i.postimg.cc/mZXngT3L/help.png)
 
-### EXAMPLES
+# EXAMPLES
 
 ![usage-lat](https://i.postimg.cc/PJpQxnhJ/usage-lat.png)
 
