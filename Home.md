@@ -24,7 +24,7 @@ Support for more languages (including **Polish**, **Spanish**) is under active d
 
 **1b.** Alternatively, lng-cv can be compiled from sources by Free Pascal:
 
-fpc -Mdelphiunicode ./lng-cv.pas
+fpc ./lng-cv.pas
 
 **2a.** If access is denied, make the file executable:
 
@@ -40,10 +40,10 @@ sudo cp lng-cv /var/usrlocal/bin/
 
 # USAGE
 
-![help](https://i.postimg.cc/mZXngT3L/help.png)
+![help](https://i.postimg.cc/wxCmKf4C/help-1-0-1.png)
 
 # EXAMPLES
 
-![usage-lat](https://i.postimg.cc/PJpQxnhJ/usage-lat.png)
+![usage-lat](https://i.postimg.cc/pdL9QgyF/usage-lat.png)
 
 ![usage-tca](https://i.postimg.cc/9fyMcxv2/usage-tca.png)
