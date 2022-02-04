@@ -6,6 +6,12 @@ lng-cv constitutes a set of linguistic tools which allow **(a)** displaying pron
 
 Multiple modern and ancient languages are (projected to be) supported.
 
+# END OF LIFE
+
+lng-cv is considered deprecated in favor of lngcnv, which has been completely rewritten from Pascal into Rust. Please, install lngcnv: https://github.com/piotrbajdek/lngcnv
+
+Since the sister project lngcnv (in Rust) is where the further development occurs, lng-cv (in Pascal) will no longer be maintained.
+
 # SUPPORTED LANGUAGES
 
 **1. English:** orthography
@@ -16,7 +22,7 @@ Multiple modern and ancient languages are (projected to be) supported.
 
 **4. Tikuna:** pronunciation & orthography
 
-Support for more languages (including **Polish**, **Spanish**) is under active development.
+Support for more languages (including **Polish**, **Spanish**) is under active development (**lngcnv**).
 
 # INSTALLATION
 
@@ -38,12 +44,11 @@ sudo cp lng-cv /usr/bin/
 
 sudo cp lng-cv /var/usrlocal/bin/
 
+
 # USAGE
 
-![help](https://i.postimg.cc/wxCmKf4C/help-1-0-1.png)
+![help]()
 
 # EXAMPLES
 
-![usage-lat](https://i.postimg.cc/dQNXTcYR/usage-lat.png)
-
-![usage-tca](https://i.postimg.cc/9fyMcxv2/usage-tca.png)
+![usage-lat]()
