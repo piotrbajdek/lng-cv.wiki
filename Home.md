@@ -51,4 +51,4 @@ sudo cp lng-cv /var/usrlocal/bin/
 
 # EXAMPLES
 
-![usage-lat]()
+![usage-lat](https://i.postimg.cc/d3knRJ8D/usage-lat.png)
